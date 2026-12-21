@@ -1,0 +1,4 @@
+Model,Error difference (Eye+Brain minus Eye),95% CI low,95% CI high
+Lasso logistic,0.0,0.0,0.0
+Random forest,0.022,0.006,0.039
+Neural network,0.087,0.038,0.141

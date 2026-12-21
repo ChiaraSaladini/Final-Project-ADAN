@@ -1,0 +1,11 @@
+Model,Features,Test balanced error,95% CI low,95% CI high
+Lasso logistic,Eye,0.285,0.22,0.356
+Lasso logistic,Brain,0.481,0.439,0.529
+Lasso logistic,Eye + Brain,0.285,0.22,0.356
+Random forest,Eye,0.276,0.218,0.338
+Random forest,Brain,0.483,0.437,0.524
+Random forest,Eye + Brain,0.298,0.239,0.356
+Neural network,Eye,0.257,0.203,0.312
+Neural network,Brain,0.506,0.46,0.553
+Neural network,Eye + Brain,0.341,0.286,0.4
+Baseline (always not bought),-,0.5,,

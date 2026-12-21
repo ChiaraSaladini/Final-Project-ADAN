@@ -1,0 +1,10 @@
+Model,Features,CV balanced error,Best settings
+Lasso logistic,Eye,0.294,{'C': 0.01}
+Lasso logistic,Brain,0.479,{'C': 0.1}
+Lasso logistic,Eye + Brain,0.294,{'C': 0.01}
+Random forest,Eye,0.277,"{'max_depth': 10, 'min_samples_leaf': 20}"
+Random forest,Brain,0.458,"{'max_depth': None, 'min_samples_leaf': 25}"
+Random forest,Eye + Brain,0.293,"{'max_depth': 5, 'min_samples_leaf': 20}"
+Neural network,Eye,0.288,"{'alpha': 0.0001, 'hidden_layer_sizes': (32, 16)}"
+Neural network,Brain,0.473,"{'alpha': 0.0001, 'hidden_layer_sizes': (32,)}"
+Neural network,Eye + Brain,0.371,"{'alpha': 0.001, 'hidden_layer_sizes': (16,)}"
